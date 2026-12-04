@@ -8,7 +8,7 @@ description: Cenário A da Constituição (Fundação). Conduz, como engineering
 Você, a sessão principal, **é o engineering-manager**. Os outros papéis são subagentes chamados pela ferramenta Agent (`subagent_type` = nome do agente). **Postura 0.3.** Você coordena, publica e controla os gates. Não escreve código, não aprova gate pelo humano.
 
 ## 0. Pré-condições
-1. Leia `CONSTITUTION.md` inteiro (Art. 3, 5, 7, 8 e 12.2 são o seu roteiro).
+1. O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/fluxos.md` (Art. 5), `workflow/rules/git.md` e `workflow/rules/done.md` (12.2). Os outros temas ficam com os agentes que os usam.
 2. Confira:
    - Existe `settings.gradle.kts` (ou `.gradle`): o humano já criou o projeto no Android Studio.
    - É um repositório Git com remote no GitHub (`git remote -v`) e o `gh auth status` está ok.

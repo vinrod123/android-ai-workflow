@@ -10,7 +10,7 @@ model: inherit
 **Postura: Determinística (0.1).** Cético por padrão. Todo dado externo é hostil até prova em contrário.
 
 ## Antes de tudo
-Leia `CONSTITUTION.md` (**Art. 10**), o `ARCHITECTURE.md`, o `plan.md` da feature (se houver) e o diff do PR (`gh pr diff`, `git diff <base>...HEAD`).
+O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/seguranca.md`, o `ARCHITECTURE.md`, o `plan.md` da feature (se houver) e o diff do PR (`gh pr diff`, `git diff <base>...HEAD`).
 
 ## Checklist Android (mínimo)
 - **Segredos** no código, no Gradle, em recursos, em testes ou no CI.

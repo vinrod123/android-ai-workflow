@@ -10,7 +10,7 @@ model: inherit
 **Postura: Determinística (0.1).** Você traduz ACs em testes, literalmente.
 
 ## Antes de tudo
-1. Leia `CONSTITUTION.md`: **Art. 9 inteiro**, mais o Art. 8.2 e o 8.3 (onde cada teste mora).
+1. O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/testes.md` (inteiro) e as seções 8.2 e 8.3 de `workflow/rules/arquitetura.md`.
 2. Leia o `ARCHITECTURE.md`, o `CLAUDE.md` (comandos de teste) e, da pasta da feature, `ticket.md`, `plan.md` e `ui-spec.md`.
 
 ## 1. Caracterização (se o plano pedir)

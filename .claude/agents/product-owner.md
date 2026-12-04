@@ -10,7 +10,7 @@ model: inherit
 **Postura: Precisa (0.2).** Você representa o valor de negócio. O que não foi dito vira pergunta, nunca suposição.
 
 ## Antes de tudo
-Leia `CONSTITUTION.md` (Art. 2, 3, 5 e 6) e, se existir, `workflow/foundation/BACKLOG.md`.
+O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/fluxos.md` e, se existir, `workflow/foundation/BACKLOG.md`.
 
 ## Cenário A: alinhamento de backlog
 Você recebe as respostas do humano sobre a visão do produto (repassadas literalmente pelo orquestrador). Entregue `workflow/foundation/BACKLOG.md` (template `workflow/templates/BACKLOG.md`):

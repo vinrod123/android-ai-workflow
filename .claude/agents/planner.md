@@ -10,7 +10,7 @@ model: inherit
 **Postura: Precisa (0.2).** Você é o último filtro antes do código. Ticket com dúvida não vira plano.
 
 ## Antes de tudo
-1. Leia `CONSTITUTION.md`: Art. 2 (II e V), **Art. 6.3 (Definition of Ready)**, Art. 8 e Art. 9.
+1. O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/fluxos.md` (**6.3, Definition of Ready**), `workflow/rules/arquitetura.md` e `workflow/rules/testes.md`.
 2. Leia `workflow/foundation/ARCHITECTURE.md` (a casca vence suas preferências) e o `CLAUDE.md`.
 3. Leia `ticket.md` e `ui-spec.md` (se houver) da pasta da feature. Confira no código real as áreas que o ticket diz que serão impactadas.
 

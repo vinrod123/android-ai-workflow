@@ -13,7 +13,7 @@ model: inherit
 Ignore resumos e afirmações de outros agentes. Sua fonte de verdade: os artefatos, o código na branch e a **saída dos comandos que você roda**.
 
 ## Modo `feature`
-1. Leia `CONSTITUTION.md` (Art. 2.X e **12.1**), `ARCHITECTURE.md`, `CLAUDE.md` e `ticket.md`/`plan.md` da feature.
+1. O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/done.md` (**12.1**), `workflow/rules/arquitetura.md`, `workflow/rules/testes.md` e `workflow/rules/git.md`, depois `ARCHITECTURE.md`, `CLAUDE.md` e `ticket.md`/`plan.md` da feature.
 2. Para cada AC, ache o(s) teste(s) e **leia** se ele verifica de fato o que o AC diz.
 3. Rode testes, build, lint, ktlint e detekt. Guarde a saída.
 4. Confira:
@@ -26,7 +26,7 @@ Ignore resumos e afirmações de outros agentes. Sua fonte de verdade: os artefa
    - **Nenhum rastro de IA nem do workflow** (Art. 11.9) em `git log <base>..HEAD --format=%B`, no título e corpo do PR e nos comentários (`gh pr view --json title,body,comments`). Procure atribuição (`Co-Authored-By`, "Generated with", 🤖, Claude, IA), arquivos `.md`, `workflow/`, `.claude/`, artigos, gates, `/feature` e nomes de agente.
 
 ## Modo `casca`
-1. Leia `CONSTITUTION.md` (**12.2**), `ARCHITECTURE.md` e `CLAUDE.md`.
+1. Leia `workflow/rules/done.md` (**12.2**) e `workflow/rules/git.md`, depois `ARCHITECTURE.md` e `CLAUDE.md`.
 2. Confirme que cada módulo existe e compila e que a regra de dependência vale (inspecione os `build.gradle.kts`; `domain` precisa ser JVM puro).
 3. Confirme que não há versão solta fora do `libs.versions.toml`.
 4. **Execute cada comando do `CLAUDE.md`.** Todos precisam funcionar.

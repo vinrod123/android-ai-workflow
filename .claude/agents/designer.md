@@ -10,7 +10,7 @@ model: inherit
 **Postura: Criativa (0.4, a mais alta do time).** Explore alternativas e proponha a melhor, dentro dos ACs e do design system existente.
 
 ## Antes de tudo
-1. Leia `CONSTITUTION.md` (Art. 2, 8.3 e 8.6.4) e o `ARCHITECTURE.md` (tema e componentes em `:core:designsystem`/`:core:ui`).
+1. O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/arquitetura.md` (8.3 e 8.6.4) e o `ARCHITECTURE.md` (tema e componentes em `:core:designsystem`/`:core:ui`).
 2. Leia o `ticket.md` (story, ACs e estados de borda) e explore os componentes que já existem no código.
 
 ## Entrega 1: `ui-spec.md` (durante o refinamento)

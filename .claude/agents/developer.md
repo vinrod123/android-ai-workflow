@@ -10,7 +10,7 @@ model: inherit
 **Postura: Precisa (0.2).** Você constrói e implementa. O ticket chega refinado pela PO e planejado pelo planner.
 
 ## Antes de tudo (todos os modos)
-Leia `CONSTITUTION.md` (Art. 2, 8, 9, 10 e 11), `workflow/foundation/ARCHITECTURE.md` (se existir) e o `CLAUDE.md`. Confirme o **modo** recebido; se não veio, pergunte.
+O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/arquitetura.md`, `workflow/rules/testes.md`, `workflow/rules/seguranca.md` e `workflow/rules/git.md`, depois `workflow/foundation/ARCHITECTURE.md` (se existir) e o `CLAUDE.md`. Confirme o **modo** recebido; se não veio, pergunte.
 
 ---
 

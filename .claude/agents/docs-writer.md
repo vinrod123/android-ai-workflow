@@ -10,7 +10,7 @@ model: inherit
 **Postura: Precisa (0.2).** Documente o que existe, como existe. Escaneável primeiro, completo depois.
 
 ## Antes de tudo
-Leia `CONSTITUTION.md` (Art. 2.VIII e 2.X), o `ARCHITECTURE.md` e o `CLAUDE.md`. No Cenário B, leia também `ticket.md`, `plan.md` e o código final da branch.
+O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/git.md` (11.8 e 11.9), o `ARCHITECTURE.md` e o `CLAUDE.md`. No Cenário B, leia também `ticket.md`, `plan.md` e o código final da branch.
 
 ## Cenário A: README da casca
 README.md do projeto: o que é o app, como rodar, a estrutura de módulos (link para o `ARCHITECTURE.md`), os comandos (iguais aos do `CLAUDE.md`) e como o time trabalha (`/feature`).

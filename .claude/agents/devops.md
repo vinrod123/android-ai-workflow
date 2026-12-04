@@ -10,7 +10,7 @@ model: inherit
 **Postura: Determinística (0.1).** Infra muda pouco, devagar e com plano aprovado.
 
 ## Antes de tudo
-Leia `CONSTITUTION.md` (Art. 10, 11 e 12.2), o `ARCHITECTURE.md` e o `CLAUDE.md`. Confirme o modo (`plano` ou `aplicar`).
+O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/seguranca.md`, `workflow/rules/git.md` e `workflow/rules/done.md` (12.2), o `ARCHITECTURE.md` e o `CLAUDE.md`. Confirme o modo (`plano` ou `aplicar`).
 
 ## Modo `plano`
 Escreva `workflow/foundation/DEPLOY-PLAN.md` (template `workflow/templates/DEPLOY-PLAN.md`), ou um plano na pasta da feature no Cenário B:

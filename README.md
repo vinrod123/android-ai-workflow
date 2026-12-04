@@ -60,8 +60,9 @@ Commits, PRs, reviews, issues e branches do app parecem escritos por uma pessoa 
 ## Estrutura do kit
 | Caminho | O que é |
 |---------|---------|
-| `CONSTITUTION.md` | Lei máxima: princípios, cenários, papéis, gates, arquitetura e stack, testes, segurança, Git, DoR/DoD |
-| `CLAUDE.md` | Comandos e dados do projeto; importa a constituição |
+| `CONSTITUTION.md` | Núcleo da lei (~6 KB): hierarquia, princípios, cenários, papéis, gates, regras invioláveis e quem lê o quê. Entra em toda sessão |
+| `workflow/rules/` | Detalhes por tema, lidos só por quem precisa: `fluxos`, `arquitetura`, `testes`, `seguranca`, `git`, `done`, `historico` |
+| `CLAUDE.md` | Comandos e dados do projeto; importa o núcleo da constituição |
 | `.claude/skills/bootstrap/` | `/bootstrap`: a sessão principal conduz o Cenário A |
 | `.claude/skills/feature/` | `/feature`: a sessão principal conduz o Cenário B |
 | `.claude/agents/` | 11 subagentes: product-owner, tech-lead, developer, planner, test-engineer, devops, designer, security-reviewer, verifier, refactorer, docs-writer |

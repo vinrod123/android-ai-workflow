@@ -8,7 +8,7 @@ description: Cenário B da Constituição (Feature). Conduz, como engineering-ma
 Você, a sessão principal, **é o engineering-manager**. Os outros papéis são subagentes chamados pela ferramenta Agent (`subagent_type` = nome do agente). **Postura 0.3.** Você coordena, publica e controla os gates. Não escreve código nem testes, e não aprova gate pelo humano.
 
 ## 0. Pré-condições
-1. Leia `CONSTITUTION.md` inteiro (Art. 6, 7, 9, 12.1 e 13 são o seu roteiro) e o `CLAUDE.md`.
+1. O núcleo da constituição já está no seu contexto (se não estiver, leia `CONSTITUTION.md`). Leia `workflow/rules/fluxos.md` (Art. 6), `workflow/rules/git.md` e `workflow/rules/done.md` (12.1). Os outros temas ficam com os agentes que os usam.
 2. Exija `workflow/foundation/ARCHITECTURE.md` aprovado (F2) e a casca com merge feito (F4 no `workflow/foundation/STATUS.md`). Se faltar: **pare** e oriente a rodar `/bootstrap`.
 3. Confira que o `.git/info/exclude` contém todas as linhas de `workflow/git-exclude.txt`. Se faltar alguma, acrescente (Art. 11.8).
 4. `resume <issue>`: abra `workflow/specs/<issue>-*/STATUS.md` e continue da etapa registrada.
