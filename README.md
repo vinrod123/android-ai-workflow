@@ -1,73 +1,75 @@
-# Android Workflow: kit de agentes para Claude Code
+# Android Workflow: agent kit for Claude Code
 
-Workflow com 12 papéis, dois cenários e gates humanos, governado por uma constituição única.
+A workflow with 12 roles, two scenarios and human gates, governed by a single constitution.
 
-> **Comece por [`CONSTITUTION.md`](CONSTITUTION.md).** Todo o resto deriva dela.
+> **Start with [`CONSTITUTION.md`](CONSTITUTION.md).** Everything else derives from it.
 
-## Os dois cenários
+## The two scenarios
 
-| | Comando | Quando |
+| | Command | When |
 |---|---|---|
-| **A: Fundação** | `/bootstrap` | Uma vez por projeto. A PO alinha o backlog, o tech-lead define a casca, o developer constrói, o devops implanta. Num projeto existente roda em modo mapeamento (documenta a casca que já existe). |
-| **B: Feature** | `/feature <issue>` | Por story. A PO refina, o planner faz o check final e o plano, o test-engineer monta os testes RED, o developer implementa, depois vêm reviews, verifier e merge humano. |
+| **A: Foundation** | `/bootstrap` | Once per project. The PO aligns the backlog, the tech-lead defines the skeleton, the developer builds it, devops deploys it. On an existing project it runs in mapping mode (documents the skeleton that already exists). |
+| **B: Feature** | `/feature <issue>` | Per story. The PO refines, the planner does the final check and the plan, the test-engineer writes the RED tests, the developer implements, then come reviews, the verifier and the human merge. |
 
-## O repositório do app é só do app (Art. 11.8)
+## The app repository is app-only (Art. 11.8)
 
-Nenhum arquivo deste kit é commitado no projeto Android. Eles ficam **só na sua máquina**, ignorados pelo `.git/info/exclude`, que é local e também não vai para o Git. O que o time precisa ver (ticket, plano, validação) é publicado como texto na issue e no PR do GitHub.
+No file from this kit is ever committed to the Android project. They live **only on your machine**, ignored through `.git/info/exclude`, which is local and is not pushed either. What the team needs to see (ticket, plan, validation) is published as text on the GitHub issue and PR.
 
-Nunca são commitados (lista em [`workflow/git-exclude.txt`](workflow/git-exclude.txt)):
+Never committed (list in [`workflow/git-exclude.txt`](workflow/git-exclude.txt)):
 ```
 CONSTITUTION.md   CLAUDE.md   CLAUDE.local.md   .claude/   workflow/
 ```
-O `git_guard.py` bloqueia `git add` e `git commit` desses caminhos. Ele só atua em projetos Android (com `settings.gradle*` na raiz), então não interfere neste repositório do kit.
+`git_guard.py` blocks `git add` and `git commit` on these paths. It only acts on Android projects (with `settings.gradle*` at the root), so it does not interfere with this kit repository.
 
-## Sem rastro de IA no GitHub do app (Art. 11.9)
+## No AI trace on the app's GitHub (Art. 11.9)
 
-Commits, PRs, reviews, issues e branches do app parecem escritos por uma pessoa do time:
-- **Sem atribuição de IA.** O `.claude/settings.json` desliga o `Co-Authored-By` e o "Generated with Claude Code", e o `CLAUDE.md` reforça a regra.
-- **Sem referência ao workflow.** Nada de arquivos `.md`, `workflow/`, `.claude/`, artigos, gates, `/feature` ou nomes de agente.
-- **Publicação pelos modelos limpos** de `workflow/github/`, renderizados em `workflow/out/` (local), nunca pelo artefato cru.
-- **O guard bloqueia o comando** se qualquer rastro aparecer no texto: inline, em heredoc ou no arquivo do `--body-file`.
+The app's commits, PRs, reviews, issues and branches read as if written by a team member:
+- **No AI attribution.** `.claude/settings.json` turns off `Co-Authored-By` and "Generated with Claude Code", and `CLAUDE.md` reinforces the rule.
+- **No reference to the workflow.** No `.md` files, `workflow/`, `.claude/`, articles, gates, `/feature` or agent names.
+- **Publishing through the clean templates** in `workflow/github/`, rendered into `workflow/out/` (local), never from the raw artifact.
+- **The guard blocks the command** if any trace shows up in the text: inline, in a heredoc or in the `--body-file` file.
 
-## Instalar num projeto Android
-1. **Crie o projeto manualmente** no Android Studio e o repositório no GitHub (o workflow não faz isso).
-2. **Antes de copiar os arquivos**, ative a exclusão na raiz do projeto, para que um `git add .` seu nunca os pegue:
+## Install in an Android project
+1. **Create the project manually** in Android Studio and the repository on GitHub (the workflow does not do this).
+2. **Before copying the files**, enable the exclusion at the project root, so that a `git add .` of yours never picks them up:
    ```powershell
-   Get-Content <caminho-do-kit>\workflow\git-exclude.txt | Add-Content .git\info\exclude
+   Get-Content <kit-path>\workflow\git-exclude.txt | Add-Content .git\info\exclude
    ```
-3. Copie para a raiz do projeto:
+3. Copy to the project root:
    ```
    CONSTITUTION.md
-   CLAUDE.md                 ← o tech-lead preenche no /bootstrap
-   .claude/                  ← agents, skills, hooks e settings.json (se já existir um, mescle "permissions" e "hooks")
-   workflow/                 ← git-exclude.txt, templates/ e github/
+   CLAUDE.md                 ← filled in by the tech-lead during /bootstrap
+   .claude/                  ← agents, skills, hooks and settings.json (if one already exists, merge "permissions" and "hooks")
+   workflow/                 ← git-exclude.txt, rules/, templates/ and github/
    ```
-4. Confira que nada do workflow aparece como pendente de commit:
+4. Check that nothing from the workflow shows up as pending commit:
    ```powershell
    git status --porcelain
    ```
-5. Pré-requisitos: `gh` autenticado (`gh auth status`), `python` no PATH (para o guard), Gradle wrapper funcionando.
-6. Rode `/bootstrap`. Depois do merge da casca (F4), use `/feature <issue>` na ordem do backlog.
+5. Prerequisites: `gh` authenticated (`gh auth status`), `python` on the PATH (for the guard), a working Gradle wrapper.
+6. Run `/bootstrap`. After the skeleton is merged (F4), use `/feature <issue>` in backlog order.
 
-## Gates humanos
-| Cenário A | Cenário B |
+## Human gates
+| Scenario A | Scenario B |
 |-----------|-----------|
-| F1 Backlog alinhado | P0 Story aprovada (só fora do backlog) |
-| F2 Casca aprovada | P1 Plano aprovado |
-| F3 Implantação aprovada | P2 Contrato RED (obrigatório) |
-| F4 Merge da casca | P3 Merge |
+| F1 Backlog aligned | P0 Story approved (only outside the backlog) |
+| F2 Skeleton approved | P1 Plan approved |
+| F3 Deployment approved | P2 RED contract (mandatory) |
+| F4 Skeleton merge | P3 Merge |
 
-## Estrutura do kit
-| Caminho | O que é |
+## Kit structure
+| Path | What it is |
 |---------|---------|
-| `CONSTITUTION.md` | Núcleo da lei (~6 KB): hierarquia, princípios, cenários, papéis, gates, regras invioláveis e quem lê o quê. Entra em toda sessão |
-| `workflow/rules/` | Detalhes por tema, lidos só por quem precisa: `fluxos`, `arquitetura`, `testes`, `seguranca`, `git`, `done`, `historico` |
-| `CLAUDE.md` | Comandos e dados do projeto; importa o núcleo da constituição |
-| `.claude/skills/bootstrap/` | `/bootstrap`: a sessão principal conduz o Cenário A |
-| `.claude/skills/feature/` | `/feature`: a sessão principal conduz o Cenário B |
-| `.claude/agents/` | 11 subagentes: product-owner, tech-lead, developer, planner, test-engineer, devops, designer, security-reviewer, verifier, refactorer, docs-writer |
-| `.claude/hooks/git_guard.py` | Bloqueia merge, force push, approve, commit em branch protegida e qualquer arquivo do workflow no Git |
-| `workflow/git-exclude.txt` | Lista oficial do que nunca é commitado no app |
-| `workflow/templates/` | STATUS (fundação e feature), BACKLOG, ARCHITECTURE, DEPLOY-PLAN, ticket, plan, ui-spec, security-report, validation |
-| `workflow/github/` | Modelos de corpo de issue e PR, usados com `--body-file` |
-| `workflow/foundation/`, `workflow/specs/` | Criados no projeto durante o uso: os artefatos de cada cenário (locais) |
+| `CONSTITUTION.md` | Core of the law (~6 KB): hierarchy, principles, scenarios, roles, gates, inviolable rules and who reads what. Loaded in every session |
+| `workflow/rules/` | Details per topic, read only by those who need them: `fluxos` (flows), `arquitetura` (architecture), `testes` (tests), `seguranca` (security), `git`, `done`, `historico` (history) |
+| `CLAUDE.md` | Project commands and data; imports the constitution core |
+| `.claude/skills/bootstrap/` | `/bootstrap`: the main session runs Scenario A |
+| `.claude/skills/feature/` | `/feature`: the main session runs Scenario B |
+| `.claude/agents/` | 11 subagents: product-owner, tech-lead, developer, planner, test-engineer, devops, designer, security-reviewer, verifier, refactorer, docs-writer |
+| `.claude/hooks/git_guard.py` | Blocks merge, force push, approve, commits on protected branches and any workflow file in Git |
+| `workflow/git-exclude.txt` | Official list of what is never committed to the app |
+| `workflow/templates/` | STATUS (foundation and feature), BACKLOG, ARCHITECTURE, DEPLOY-PLAN, ticket, plan, ui-spec, security-report, validation |
+| `workflow/github/` | Issue and PR body templates, used with `--body-file` |
+| `workflow/foundation/`, `workflow/specs/` | Created in the project during use: the artifacts of each scenario (local) |
+
+> The constitution, agents and skills are written in Brazilian Portuguese.
