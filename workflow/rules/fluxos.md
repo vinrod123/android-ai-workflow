@@ -8,7 +8,7 @@ Humano cria o projeto e o repositório → product-owner alinha o backlog (**F1*
 ### 6.1 Dimensionamento (manager; na dúvida, sobe um tamanho)
 | Tamanho | Critério | Efeito |
 |---------|----------|--------|
-| S | Ajuste local, 1 módulo, sem UI nova, sem mudar contrato | Refinamento e plano curtos |
+| S | Ajuste local, 1 módulo, sem UI nova, sem mudar contrato | Fluxo expresso (6.4) |
 | M | Feature contida, até ~3 módulos | Fluxo normal |
 | L | Feature nova com UI, dados e rede | Designer obrigatório se houver UI |
 | C | Atravessa a arquitetura, migração, vários épicos | A PO fatia em tickets S/M/L |
@@ -28,3 +28,10 @@ Story (ou demanda nova → **P0**) → product-owner refina o `ticket.md` (desig
 - [ ] Fora de escopo declarado
 - [ ] Zero perguntas abertas
 - [ ] Tamanho até L (ticket C já fatiado)
+
+### 6.4 Fluxo expresso (tamanho S)
+1. Sem designer, refactorer, docs-writer nem devops.
+2. A PO escreve o ticket já com as perguntas abertas; o manager leva todas ao humano **de uma vez**, e o planner faz o check e o plano numa chamada só (sem rodada de volta à PO, salvo lacuna nova).
+3. O `plan.md` é curto: ACs, arquivos tocados, mapa AC → teste.
+4. Reviews: só o tech-lead (e o security-reviewer se a área for sensível).
+5. Gates **P1, P2 e P3 continuam**. Se o tamanho crescer no meio, o manager volta ao fluxo normal.

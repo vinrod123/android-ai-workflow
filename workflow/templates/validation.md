@@ -1,6 +1,6 @@
 # Validation: <#issue título | Casca do projeto>
 
-> Autor: verifier (contexto limpo) · Data: <data> · Commit: <sha> · Iteração: <N>/3
+> Autor: verifier (contexto limpo) · Data: <data> · Commit: <sha> · Iteração: <N>/2
 > Modo: feature (Art. 12.1) / casca (Art. 12.2)
 
 ## Veredito: PASS / FAIL

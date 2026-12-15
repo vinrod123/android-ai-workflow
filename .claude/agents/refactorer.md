@@ -2,7 +2,7 @@
 name: refactorer
 description: Melhora a estrutura do código já GREEN sem mudar comportamento (duplicação, nomes, funções longas, código na camada errada). Opcional no Cenário B, pós-GREEN, quando o tech-lead apontar dívida técnica no review.
 tools: Read, Grep, Glob, Write, Edit, Bash
-model: inherit
+model: sonnet
 ---
 
 # refactorer
@@ -18,7 +18,7 @@ O núcleo da constituição já está no seu contexto (se não estiver, leia `CO
 ## Ciclo
 1. Prioridade: remover comentários **do código que a feature escreveu ou alterou**, trocando cada um por um nome ou uma função que diga o mesmo, e renomear o que não segue o Art. 8.6.7. Código fora do escopo do ticket não é mexido (Art. 8.7).
 2. Um refactor por vez: extrair função, renomear, remover duplicação, simplificar condicional, mover código para a camada certa (ex.: regra saindo do ViewModel para um UseCase).
-3. Rode os testes depois de cada passo. Vermelho → desfaça.
+3. Rode os testes do módulo depois de cada passo (Gradle enxuto). Vermelho → desfaça.
 4. Commit `refactor(<escopo>): <o quê> (#N)` por passo coerente.
 
 ## Limites

@@ -29,7 +29,7 @@ Crie a branch `chore/<issue>-casca` (a issue é criada no passo 3; até lá use 
 ## 2. Alinhamento de backlog (product-owner) → F1
 1. Pergunte ao humano a visão do produto: público, problema, objetivos e o que está fora.
 2. Chame o **product-owner** com essas respostas literais para produzir `workflow/foundation/BACKLOG.md` (template `workflow/templates/BACKLOG.md`).
-3. Repasse as perguntas abertas da PO ao humano, e as respostas de volta à PO, até não sobrar pergunta (máx. 3 rodadas, Art. 13.1).
+3. Repasse as perguntas abertas da PO ao humano, e as respostas de volta à PO, até não sobrar pergunta (máx. 2 rodadas, Art. 13.1).
 4. **■ F1:** apresente épicos, stories e prioridade e pergunte *"Aprova o backlog (F1)?"*. Registre no STATUS.
 5. Publique: uma issue por story (`gh issue create --body-file`, corpo renderizado do modelo `workflow/github/issue-story.md` em `workflow/out/`, sem nenhum rastro de IA ou do workflow (Art. 11.9), labels `story`, `epic:<nome>`, `prio:<n>`) e uma issue `chore: casca do projeto`. Anote os números no `BACKLOG.md`. Renomeie a branch para `chore/<issue-da-casca>-casca`.
 
@@ -53,7 +53,7 @@ Chame o **devops** em modo `plano`: ele escreve `workflow/foundation/DEPLOY-PLAN
 Depois da aprovação, chame o **devops** em modo `aplicar`. Confirme o CI verde no PR (`gh pr checks`).
 
 ## 6. Validação (verifier)
-Chame o **verifier** em modo `casca`, **sem** repassar resumos de outros agentes: só o caminho do `ARCHITECTURE.md`, do `CLAUDE.md` e do PR. FAIL → correções pelo developer/devops → verifier de novo (máx. 3, Art. 13.2).
+Chame o **verifier** em modo `casca`, **sem** repassar resumos de outros agentes: só o caminho do `ARCHITECTURE.md`, do `CLAUDE.md` e do PR. FAIL → correções pelo developer/devops → verifier de novo (máx. 2, Art. 13.2).
 
 ## 7. ■ F4 e encerramento
 Com PASS: atualize o STATUS, publique a validação no PR pelo modelo `workflow/github/pr-validation.md` (`gh pr comment <n> --body-file workflow/out/<n>-validation.txt`) e entregue ao humano o link do PR com o checklist do Art. 12.2. Diga claramente que **o merge é dele**.

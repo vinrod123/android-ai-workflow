@@ -1,6 +1,6 @@
 # CONSTITUIÇÃO DO WORKFLOW ANDROID
 
-> **Versão:** 3.2.0 · Lei máxima do workflow. Só um humano altera (Art. 15).
+> **Versão:** 3.3.0 · Lei máxima do workflow. Só um humano altera (Art. 15).
 > Este é o **núcleo**. Os detalhes de cada tema ficam em `workflow/rules/` e valem igual (Art. 14).
 
 **A fundação decide como o projeto é construído. O ticket decide o que é certo. O teste prova. O humano decide quando está pronto.**
@@ -57,10 +57,11 @@ O **engineering-manager** é a sessão principal (`/bootstrap`, `/feature`); os 
 5. Zero comentários no código novo ou alterado; nomes que revelam intenção (Art. 8.6).
 6. Nunca segredo no código ou no Git (Art. 10.2).
 7. Bloqueado, em dúvida ou em conflito de regra: pare e escale. Contornar é proibido.
+8. **Gradle enxuto:** rode só o módulo afetado com `-q --console=plain` e, em falha, leia só o trecho do erro. Build ou suíte completa, só o verifier e o CI.
 
 ## Art. 13 — Loops
-1. Planner ↔ PO/humano: no máximo **3 rodadas** de perguntas; depois, o manager escala.
-2. Verifier: no máximo **3 iterações** de correção; depois, o manager escala com as opções.
+1. Planner ↔ PO/humano: no máximo **2 rodadas** de perguntas; depois, o manager escala.
+2. Verifier: no máximo **2 iterações** de correção; depois, o manager escala com as opções.
 
 ## Art. 14 — Onde está cada regra
 | Artigo | Arquivo | Quem lê |

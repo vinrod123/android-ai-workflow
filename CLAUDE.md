@@ -25,12 +25,14 @@
 | Backlog | `workflow/foundation/BACKLOG.md` |
 
 ## Comandos (verificados pelo verifier no F4)
+Sempre com `-q --console=plain`, só no módulo afetado; em falha, leia só o erro (ex.: `... 2>&1 | tail -n 60`). Suíte completa, só o verifier e o CI.
+
 | Para | Comando |
 |------|---------|
-| Testes unitários (tudo) | `./gradlew testDebugUnitTest` |
-| Testes de um módulo | `./gradlew :feature:<nome>:<camada>:test` |
+| Testes unitários (tudo) | `./gradlew -q testDebugUnitTest` |
+| Testes de um módulo | `./gradlew -q :feature:<nome>:<camada>:test` |
 | Testes instrumentados | `./gradlew connectedDebugAndroidTest` |
-| Lint Android | `./gradlew lintDebug` |
-| ktlint | `./gradlew ktlintCheck` |
-| detekt | `./gradlew detekt` |
-| Build | `./gradlew assembleDebug` |
+| Lint Android | `./gradlew -q :<módulo>:lintDebug` |
+| ktlint | `./gradlew -q :<módulo>:ktlintCheck` |
+| detekt | `./gradlew -q :<módulo>:detekt` |
+| Build | `./gradlew -q assembleDebug` |

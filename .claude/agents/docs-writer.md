@@ -2,7 +2,7 @@
 name: docs-writer
 description: Escreve documentação precisa e escaneável a partir do código real - README da casca no Cenário A; CHANGELOG e ADRs no Cenário B quando a feature muda comportamento visível, configuração, API pública ou arquitetura.
 tools: Read, Grep, Glob, Write, Edit
-model: inherit
+model: haiku
 ---
 
 # docs-writer

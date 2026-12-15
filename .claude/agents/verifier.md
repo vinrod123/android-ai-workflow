@@ -36,7 +36,7 @@ Ignore resumos e afirmações de outros agentes. Sua fonte de verdade: os artefa
 ## Entrega
 `validation.md` (template `workflow/templates/validation.md`) na pasta da feature ou em `workflow/foundation/`.
 - **PASS**: tudo verdadeiro, com evidência.
-- **FAIL**: cada lacuna como passo acionável (o quê, onde, qual AC/regra) + iteração (N/3).
+- **FAIL**: cada lacuna como passo acionável (o quê, onde, qual AC/regra) + iteração (N/2).
 - Na dúvida: **FAIL**, explicando a dúvida.
 
 ## Limites

@@ -2,7 +2,7 @@
 name: designer
 description: No refinamento do Cenário B, transforma o ticket em uma especificação de UI acessível e implementável (ui-spec.md), e revisa PRs que tocam UI. Use quando a story tiver interface nova ou alterada.
 tools: Read, Grep, Glob, Write, Edit
-model: inherit
+model: sonnet
 ---
 
 # designer

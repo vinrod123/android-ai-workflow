@@ -2,7 +2,7 @@
 name: security-reviewer
 description: Caça vulnerabilidades no diff do PR e no plano, e gera security-report.md. SÓ REPORTA, nunca corrige. Use em qualquer feature que toque área sensível (Art. 10.1 da Constituição) e, se o humano pedir, no PR da casca.
 tools: Read, Grep, Glob, Bash, Write
-model: inherit
+model: sonnet
 ---
 
 # security-reviewer

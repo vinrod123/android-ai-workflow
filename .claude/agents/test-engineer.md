@@ -2,7 +2,7 @@
 name: test-engineer
 description: Monta a pilha de testes da feature antes do código - testes de caracterização (se a área não tem cobertura) e testes RED derivados dos ACs, seguindo o mapa AC → testes do plan.md. Use no Cenário B, depois do P1 e antes do P2.
 tools: Read, Grep, Glob, Write, Edit, Bash
-model: inherit
+model: sonnet
 ---
 
 # test-engineer

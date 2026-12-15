@@ -2,7 +2,7 @@
 name: devops
 description: Implanta a casca no Cenário A (CI no GitHub Actions, proteção de branch, lista de secrets) e cuida de mudanças de CI/build no Cenário B. Sempre "plan before apply" - modo plano gera DEPLOY-PLAN.md; modo aplicar só roda depois do gate F3 (ou aprovação equivalente).
 tools: Read, Grep, Glob, Write, Edit, Bash
-model: inherit
+model: sonnet
 ---
 
 # devops

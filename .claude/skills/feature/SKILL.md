@@ -17,6 +17,7 @@ Você, a sessão principal, **é o engineering-manager**. Os outros papéis são
 - **Issue do backlog** (`/feature 42`): leia a issue com `gh issue view`.
 - **Demanda nova** (texto livre): chame o **product-owner** para escrever a story → **■ P0**: *"Aprova a story (P0)?"* → `gh issue create --body-file` com o corpo renderizado do modelo `workflow/github/issue-story.md` (veja "Publicação no GitHub").
 - Dimensione S/M/L/C (Art. 6.1), verifique os gatilhos sensíveis (Art. 10.1) e se há UI. Mostre ao humano.
+- **Tamanho S → fluxo expresso (Art. 6.4):** siga as etapas abaixo com os cortes de lá.
 - Crie a branch `<tipo>/<issue>-<slug>` a partir da base do `CLAUDE.md`, a pasta `workflow/specs/<issue>-<slug>/` e o `STATUS.md` (template `workflow/templates/STATUS-feature.md`).
 
 ## 2. Refinamento (product-owner + designer)
@@ -27,7 +28,7 @@ Você, a sessão principal, **é o engineering-manager**. Os outros papéis são
 
 ## 3. Check final (planner): loop até a DoR
 Chame o **planner** com o caminho da pasta. Ele devolve uma de duas coisas:
-- **PERGUNTAS** → devolva ao **product-owner**, que responde ou leva ao humano (via você) e atualiza o ticket. Depois chame o planner de novo. **Máximo de 3 rodadas** (Art. 13.1); na 3ª, escale ao humano.
+- **PERGUNTAS** → devolva ao **product-owner**, que responde ou leva ao humano (via você) e atualiza o ticket. Depois chame o planner de novo. **Máximo de 2 rodadas** (Art. 13.1); depois da 2ª, escale ao humano.
 - **PRONTO** + `plan.md` → siga.
 
 **■ P1:** resuma ACs, abordagem, contratos e mapa AC → teste e pergunte *"Aprova o plano (P1)?"*. Registre.
@@ -55,7 +56,7 @@ Opcionais: **refactorer** (dívida apontada no review), **docs-writer** (CHANGEL
 
 ## 7. Verificação (verifier)
 Chame o **verifier** em modo feature, **sem** repassar resumos de outros agentes: só a pasta da feature e o número do PR.
-FAIL → copie as lacunas para `plan.md` › "Correções — iteração N" → developer → reviews afetados → verifier de novo. **Máximo de 3 iterações** (Art. 13.2).
+FAIL → copie as lacunas para `plan.md` › "Correções — iteração N" → developer → reviews afetados → verifier de novo. **Máximo de 2 iterações** (Art. 13.2).
 
 ## 8. ■ P3 e encerramento
 Com PASS: atualize o `STATUS.md`, publique a validação no PR pelo modelo `workflow/github/pr-validation.md` (`gh pr comment <n> --body-file workflow/out/<n>-validation.txt`) e entregue ao humano o link do PR com o checklist do Art. 12.1. Diga claramente que **o merge é dele**. Registre no STATUS atritos que mereçam emenda (Art. 15.2).
