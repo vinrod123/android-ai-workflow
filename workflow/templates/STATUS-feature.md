@@ -8,8 +8,8 @@
 | Área sensível | Não / Sim: <gatilho do Art. 10.1> |
 | UI | Não / Sim |
 | Etapa atual | <story \| P0 \| refinamento \| planner \| P1 \| RED \| P2 \| implementação \| review \| verify \| P3> |
-| Rodadas do planner | 0 / 3 |
-| Iteração do verifier | 0 / 3 |
+| Rodadas do planner | 0 / 2 |
+| Iteração do verifier | 0 / 2 |
 
 ## Registro de gates
 | Gate | Data | Decisão | Quem | Observações |

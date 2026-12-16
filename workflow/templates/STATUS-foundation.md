@@ -6,8 +6,8 @@
 | Issue da casca | #<n> |
 | Branch | `chore/<n>-casca` |
 | Etapa atual | <backlog \| F1 \| casca \| F2 \| construção \| review \| deploy-plan \| F3 \| verify \| F4> |
-| Rodadas de perguntas (PO) | 0 / 3 |
-| Iteração do verifier | 0 / 3 |
+| Rodadas de perguntas (PO) | 0 / 2 |
+| Iteração do verifier | 0 / 2 |
 
 ## Registro de gates
 | Gate | Data | Decisão | Quem | Observações |
